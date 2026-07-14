@@ -1,3 +1,5 @@
+<img src="展示.gif" width="700" alt="專案動態操作展示">
+ 
 # 📊 每日科技資訊品質監控系統 (Tech News QA Monitor)
 
 本專案是一個基於 **Playwright**、**BeautifulSoup4** 與 **Python** 的自動化品質監控工具。旨在模擬 QA 測試思維，每日自動抓取主流科技媒體資訊，並透過參數化的驗證邏輯，確保資料的完整性、時效性與正確性，最終產出高質感的 HTML 測試儀表板。
