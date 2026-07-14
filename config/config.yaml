@@ -1,0 +1,30 @@
+scrape:
+  timeout_seconds: 30
+  target_sites:
+    # --- RSS 來源 (格式標準，非常穩定) ---
+    - name: "Google News Tech"
+      type: "rss"
+      url: "https://news.google.com/rss/search?q=technology"
+    - name: "Microsoft News"
+      type: "rss"
+      url: "https://news.microsoft.com/feed/"
+    - name: "Apple Newsroom"
+      type: "rss"
+      url: "https://www.apple.com/newsroom/rss-feed.rss"
+    
+    # --- HTML 來源 (即時動態，需依網站改版調整) ---
+    - name: "TechCrunch"
+      type: "html"
+      url: "https://techcrunch.com/"
+    - name: "The Verge"
+      type: "html"
+      url: "https://www.theverge.com/tech"
+    - name: "Wired"
+      type: "html"
+      url: "https://www.wired.com/category/business/tech/"
+
+report:
+  output_path: "report/output.md"
+validation:
+  min_content_length: 50
+  max_content_length: 200
